@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Original Smart Player geometric prism play mark -->
+    <path
+        android:fillColor="#2979FF"
+        android:pathData="M38,30 L78,54 L38,78 C36,79.2 33.5,77.7 33.5,75.4 L33.5,32.6 C33.5,30.3 36,28.8 38,30 Z" />
+    <path
+        android:fillColor="#82B1FF"
+        android:pathData="M38,30 L78,54 L54,54 L33.5,41 L33.5,32.6 C33.5,30.3 36,28.8 38,30 Z" />
+</vector>
